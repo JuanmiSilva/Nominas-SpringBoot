@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Error</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+    </head>
+    <body>
+        <h1>Se ha producido un error</h1>
+        <p th:text="${mensaje}"></p>
+        <a th:href="@{/}">
+            <button type="button">Volver al menú</button>
+        </a>
+    </body>
+</html>

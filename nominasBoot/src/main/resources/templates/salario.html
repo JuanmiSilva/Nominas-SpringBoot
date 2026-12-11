@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Salario</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+    </head>
+    <body>
+        <h1>Introduce el dni del empleado</h1>
+        <form th:action="@{/empleados/mostrarSalario}" method="get">
+            <input type="text" name="dni" placeholder="DNI" required>
+            <button type="submit">Ver salario</button>
+        </form>
+        <a th:href="@{/}">
+            <button type="button">Volver al menú</button>
+        </a>
+    </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Modificar Empleado</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+    </head>
+    <body>
+        <h1>Introduce los datos del empleado a buscar</h1>
+        <form th:action="@{/empleados/filtrado}" method="get">
+            <br>
+            <input type="text" name="dni" placeholder="DNI">
+            <br>
+            <input type="text" name="nombre" placeholder="Nombre">
+            <br>
+            <input type="text" name="sexo" placeholder="M o F">
+            <br>
+            <input type="number" name="categoria" placeholder="categoria">
+            <br>
+            <input type="number" name="anyos" placeholder="Anyo">
+            <br>
+
+            <button type="submit">Filtrar Empleados</button>
+        </form>
+        <a th:href="@{/}">
+            <button type="button">Volver al menú</button>
+        </a>
+    </body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mostrar Salario</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+    </head>
+    <body>
+        <h1 th:if="${sueldo != 0}"
+            th:text="'El salario de &quot;' + ${dni} + '&quot; es &quot;' + ${sueldo} + '&quot;'"></h1>
+        <h1 th:unless="${sueldo != 0}"
+            th:text="'No se ha encontrado salario para el dni: &quot;' + ${dni} + '&quot;'"></h1>
+        <a th:href="@{/}">
+            <button type="button">Volver al menú</button>
+        </a>
+    </body>
+</html>
